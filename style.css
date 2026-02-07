@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1f2933;
+    padding: 15px 30px;
+}
+
+.logo {
+    color: rgb(241, 231, 231);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: rgb(218, 22, 22);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background: #ebecef;
+}
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+
+.card {
+    background: #f9fafb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(214, 12, 12, 0.2);
+}
+
+h2 {
+    margin-bottom: 12px;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+
+button {
+    padding: 8px 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+
+small {
+    color: red;
+    font-size: 12px;
+}
+
+
+.todo-box {
+    display: flex;
+    gap: 10px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+li {
+    background: #abbcde;
+    padding: 8px 10px;
+    margin: 6px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 6px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+li:hover {
+    background: #6a97d2;
+    transform: translateX(4px);
+}
+
+.delete-btn {
+    background: red;
+    padding: 4px 8px;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
+
+
+@media (max-width: 700px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ApexPlanet Internship Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="logo">ApexPlanet Project</div>
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Form</a></li>
+        <li><a href="#">Tasks</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+
+<div class="grid-container">
+
+ 
+    <div class="card">
+        <h2>Contact Form</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter Name">
+            <small id="nameError"></small>
+
+            <input type="email" id="email" placeholder="Enter Email">
+            <small id="emailError"></small>
+
+            <textarea id="message" placeholder="Enter Message"></textarea>
+            <small id="messageError"></small>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h2>To-Do List</h2>
+        <div class="todo-box">
+            <input type="text" id="taskInput" placeholder="Enter task">
+            <button onclick="addTask()">Add</button>
+        </div>
+        <ul id="taskList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
